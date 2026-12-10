@@ -11,7 +11,7 @@ export const Hero = (): React.ReactElement => {
             <span className="it">Petković</span>
           </h1>
           <p className="hero-role">
-            Lead AI Engineer at{' '}
+            Lead AI Engineer and Architect, currently at{' '}
             <a href="https://delphyr.ai" target="_blank" rel="noopener noreferrer">
               Delphyr B.V.
             </a>
@@ -28,7 +28,7 @@ export const Hero = (): React.ReactElement => {
       <dl className="hero-meta">
         <div>
           <dt>Citizenship</dt>
-          <dd>Dutch 🇳🇱</dd>
+          <dd>Dutch / EU 🇳🇱</dd>
         </div>
         <div>
           <dt>Languages</dt>

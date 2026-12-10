@@ -26,7 +26,7 @@ I am looking for a permanent role in the Amsterdam area. Match me against a vaca
 ## Experience
 
 - **Delphyr B.V.**, Lead AI Engineer, 07/2025 to present. Clinical AI platform: LLM harness, prompts, guardrails, evals, EHR integrations and infrastructure.
-- **Hurricane Studio**, Lead Software Engineer, 12/2021 to 07/2025. Product studio that co-created products with startups.
+- **Hurricane Studio**, Lead Software Engineer, 12/2021 to 07/2025. Partnered with startups to build products from the ground up.
 - **Totally Gifts** (via Hurricane Studio), Expert Software Engineer, 09/2024 to 07/2025. Greenfield event-driven gift card platform.
 - **Grndhouse** (via Hurricane Studio), Lead Fullstack Software Engineer, 11/2023 to 09/2024. Led five engineers on an on-demand strength training platform.
 - **Fertifa** (via Hurricane Studio), Fullstack Software Engineer and team lead, 12/2021 to 11/2023. Reproductive healthcare platform.

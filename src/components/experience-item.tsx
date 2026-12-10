@@ -5,6 +5,7 @@ export type ExperienceItemProps = {
   role: string
   company: string
   companyHref?: string
+  via?: string
   summary: string
   highlights: string[]
   stack?: string[]
@@ -16,6 +17,7 @@ export const ExperienceItem = ({
   role,
   company,
   companyHref,
+  via,
   summary,
   highlights,
   stack,
@@ -38,6 +40,7 @@ export const ExperienceItem = ({
           ) : (
             company
           )}
+          {via ? ` via ${via}` : null}
         </h3>
         <span className="exp-range">{range}</span>
       </div>

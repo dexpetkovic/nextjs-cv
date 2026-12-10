@@ -9,6 +9,13 @@ type StandardProject = {
 
 const projects: StandardProject[] = [
   {
+    title: 'Herdr MCP',
+    domain: 'github.com/dexpetkovic/herdr-mcp',
+    description:
+      "An opinionated MCP server for herdr agents that connects the Tesla Grok assistant to an agentic setup. Grok lists orchestrator agents, reads an agent's screen and sends spoken instructions to an orchestrator, so I can steer development while driving.",
+    href: 'https://github.com/dexpetkovic/herdr-mcp',
+  },
+  {
     title: 'Biller',
     domain: 'biller.elands.studio',
     description:

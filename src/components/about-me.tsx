@@ -8,9 +8,10 @@ export const AboutMe = (): React.ReactElement => {
       <div className="about">
         <div className="body">
           <p className="lead">
-            I started my career as a system engineer back in 2008, and over the years built up deep fullstack engineering
-            experience across Python, TypeScript and cloud platforms. That gives me hands-on breadth and enables me to quickly get
-            up to speed with any kind of challenge.
+            My career started with a system engineer role in 2008. Over the years I have built up deep fullstack engineering
+            experience across Python, TypeScript and cloud platforms, while always being close to the business and the customer.
+            That gives me hands-on breadth, client-facing skills and enables me to quickly get up to speed with any kind of
+            challenge.
           </p>
           <p>
             As a Dutch citizen and fluent speaker of English, Dutch and Serbian, I have worked extensively with{' '}

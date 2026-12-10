@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://dejan.petkovic.nl'),
   title: 'Dejan Petković · Lead AI Engineer',
   description:
-    'Lead AI Engineer at Delphyr B.V. and founder of Elands AI. LLM-based applications, evaluation infrastructure, and real-time AI services. Deep fullstack engineering experience since 2008 across Python, TypeScript and cloud platforms.',
+    'Lead AI Engineer at Delphyr B.V. LLM-based applications, evaluation infrastructure, and real-time AI services. Deep fullstack engineering experience since 2008 across Python, TypeScript and cloud platforms.',
   keywords: [
     'Lead AI Engineer',
     'AI Tech Lead',
@@ -45,7 +45,6 @@ export const metadata: Metadata = {
     'FastAPI',
     'TypeScript',
     'Python',
-    'Elands AI',
     'Delphyr',
     'Netherlands',
     'generative AI',
@@ -55,7 +54,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Dejan Petković · Lead AI Engineer',
     description:
-      'Lead AI Engineer at Delphyr B.V. and founder of Elands AI. LLM-based applications, evaluation infrastructure, and real-time AI services.',
+      'Lead AI Engineer at Delphyr B.V. LLM-based applications, evaluation infrastructure, and real-time AI services.',
     url: 'https://dejan.petkovic.nl/',
     type: 'profile',
     siteName: 'Dejan Petković',
@@ -68,7 +67,7 @@ export const metadata: Metadata = {
     creator: '@dexpetkovic',
     title: 'Dejan Petković · Lead AI Engineer',
     description:
-      'Lead AI Engineer at Delphyr B.V. and founder of Elands AI. LLM-based applications, evaluation infrastructure, and real-time AI services.',
+      'Lead AI Engineer at Delphyr B.V. LLM-based applications, evaluation infrastructure, and real-time AI services.',
   },
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://dejan.petkovic.nl/', types: { 'text/plain': '/llms.txt' } },
@@ -82,14 +81,13 @@ const jsonLd = {
   image: 'https://dejan.petkovic.nl/DP-profile.jpg',
   worksFor: [
     { '@type': 'Organization', name: 'Delphyr B.V.', url: 'https://delphyr.ai' },
-    { '@type': 'Organization', name: 'Elands AI' },
   ],
   nationality: { '@type': 'Country', name: 'Netherlands' },
   homeLocation: { '@type': 'Place', name: 'Belgrade, Serbia' },
   knowsLanguage: ['English', 'Dutch', 'Serbian', 'German'],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
-    name: 'Elands AI Services',
+    name: 'Side projects',
     itemListElement: [
       { '@type': 'Offer', name: 'Biller', url: 'https://biller.elands.studio/' },
       { '@type': 'Offer', name: 'Bouwen', url: 'https://bouwen.elands.studio/' },
@@ -98,7 +96,7 @@ const jsonLd = {
   },
   url: 'https://dejan.petkovic.nl/',
   description:
-    'Lead AI Engineer at Delphyr B.V. and founder of Elands AI. LLM-based applications, evaluation infrastructure, and real-time AI services, built on deep fullstack engineering experience since 2008.',
+    'Lead AI Engineer at Delphyr B.V. LLM-based applications, evaluation infrastructure, and real-time AI services, built on deep fullstack engineering experience since 2008.',
   knowsAbout: [
     'LLM applications',
     'agentic AI systems',

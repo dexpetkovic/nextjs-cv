@@ -26,10 +26,10 @@ I am looking for a permanent role in the Amsterdam area. Match me against a vaca
 ## Experience
 
 - **Delphyr B.V.**, Lead AI Engineer, 07/2025 to present. Clinical AI platform: LLM harness, prompts, guardrails, evals, EHR integrations and infrastructure.
-- **Elands AI**, Founder & AI Engineer. My own company, through which I deliver LLM applications and evaluation infrastructure.
-- **Totally Gifts**, Expert Software Engineer, 09/2024 to 07/2025. Greenfield event-driven gift card platform.
-- **Grndhouse**, Lead Fullstack Software Engineer, 11/2023 to 09/2024. Led five engineers on an on-demand strength training platform.
-- **Fertifa**, Fullstack Software Engineer and team lead, 12/2021 to 11/2023. Reproductive healthcare platform.
+- **Hurricane Studio**, Lead Software Engineer, 12/2021 to 07/2025. Product studio that co-created products with startups.
+- **Totally Gifts** (via Hurricane Studio), Expert Software Engineer, 09/2024 to 07/2025. Greenfield event-driven gift card platform.
+- **Grndhouse** (via Hurricane Studio), Lead Fullstack Software Engineer, 11/2023 to 09/2024. Led five engineers on an on-demand strength training platform.
+- **Fertifa** (via Hurricane Studio), Fullstack Software Engineer and team lead, 12/2021 to 11/2023. Reproductive healthcare platform.
 - **KPN Technium B.V.**, Senior Software Engineer, 06/2018 to 12/2021. Azure ETL platform on Kafka, Spark and Flink.
 - **IPsoft B.V.**, Software Engineer and technical lead, 02/2017 to 05/2018. Amelia conversational AI framework.
 - **Liberty Global B.V.**, Senior System Engineer, 06/2012 to 01/2017. OTT streaming architecture on AWS.
@@ -53,6 +53,7 @@ I am looking for a permanent role in the Amsterdam area. Match me against a vaca
 
 ## Side projects
 
+- **Herdr MCP** (https://github.com/dexpetkovic/herdr-mcp): MCP server that connects the Tesla Grok assistant to herdr agents, so I can follow and steer coding agents by voice while driving.
 - **Biller** (https://biller.elands.studio/): Invoicing for freelancers, sold as a one-time purchase.
 - **Bouwen** (https://bouwen.elands.studio/): Renovation progress communication for the Dutch market.
 - **2e-woning.nl** (https://2e-woning.nl): Box 3 tax calculator for a second home and other investments.

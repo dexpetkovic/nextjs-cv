@@ -8,22 +8,13 @@ type ExpEntry = {
   role: string
   company: string
   companyHref?: string
+  via?: string
   summary: string
   highlights: string[]
   stack?: string[]
 }
 
 const experiences: ExpEntry[] = [
-  {
-    role: 'Founder & AI Engineer',
-    company: 'Elands AI',
-    summary: 'Elands AI designs and delivers AI platforms for startups and small companies.',
-    highlights: [
-      'Designing and shipping LLM-based applications for clients',
-      'Building evaluation infrastructure for LLM systems',
-      'Building real-time AI services',
-    ],
-  },
   {
     from: '2025-07-01',
     role: 'Lead AI Engineer',
@@ -33,7 +24,7 @@ const experiences: ExpEntry[] = [
       'I joined Delphyr to build an AI platform specifically for the medical field. We are bringing AI into real clinical workflows, from hospitals to GP practices.',
     highlights: [
       'We won our first contract with a Dutch mental health provider, by successfully completing integration with an EHR. On top of that I lead EHR integrations across four vendors',
-      'I work with several coding agents in parallel. Each runs on a plan from Linear and a second model reviews its work',
+      'AI-native engineering is the core of my workflow. I work with several coding agents in parallel. Each runs on a plan from Linear and a second model reviews its work',
       'I led the effort to encrypt data with KEK/DEK envelope encryption and to iterate on pentests to harden the system. I automated the UDI-PI release process',
       'With the product platform in place, I now focus on the AI layer. This consists of prompt design for various workflows, guardrails, evals, integrations and the observability that keeps model behavior measurable in production',
       'I built release gating on measured eval regressions and cut the eval suite runtime from 55 to 25 minutes. LangWatch observability with PHI-safe tracing shows where the chat harness needs improvement',
@@ -63,10 +54,22 @@ const experiences: ExpEntry[] = [
     ],
   },
   {
+    from: '2021-12-01',
+    to: '2025-07-01',
+    role: 'Lead Software Engineer',
+    company: 'Hurricane Studio',
+    summary: 'Hurricane Studio offered startups a partnership to build the product from the ground up.',
+    highlights: [
+      'The mission was to co-create the product, which involved significant product engineering and design thinking',
+      'I was part of the senior team that steered client projects towards a successful completion',
+    ],
+  },
+  {
     from: '2024-09-01',
     to: '2025-07-01',
     role: 'Expert Software Engineer',
     company: 'Totally Gifts',
+    via: 'Hurricane Studio',
     summary: 'Development of a greenfield project with a new tech stack, from scratch.',
     highlights: [
       'Event-driven architecture was used to capture gift card events and process them in real-time',
@@ -80,6 +83,7 @@ const experiences: ExpEntry[] = [
     to: '2024-09-01',
     role: 'Lead Fullstack Software Engineer',
     company: 'Grndhouse',
+    via: 'Hurricane Studio',
     companyHref: 'https://grndhouse.com',
     summary:
       'Team lead managing a team of 5 backend and frontend developers on grndhouse.com, a platform for on-demand strength training.',
@@ -96,6 +100,7 @@ const experiences: ExpEntry[] = [
     to: '2023-11-01',
     role: 'Fullstack Software Engineer',
     company: 'Fertifa',
+    via: 'Hurricane Studio',
     companyHref: 'https://fertifa.com',
     summary:
       'Progressed from individual contributor to team lead, managing a team of 5 backend and frontend developers on fertifa.com, a reproductive healthcare provider.',
@@ -162,6 +167,7 @@ export const Experiences = (): React.ReactElement => {
             role={e.role}
             company={e.company}
             companyHref={e.companyHref}
+            via={e.via}
             summary={e.summary}
             highlights={e.highlights}
             stack={e.stack}

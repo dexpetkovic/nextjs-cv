@@ -14,8 +14,7 @@ export const Hero = (): React.ReactElement => {
             Lead AI Engineer at{' '}
             <a href="https://delphyr.ai" target="_blank" rel="noopener noreferrer">
               Delphyr B.V.
-            </a>{' '}
-            and founder of Elands AI.
+            </a>
           </p>
         </div>
 

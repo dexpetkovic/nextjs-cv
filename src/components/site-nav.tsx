@@ -5,7 +5,7 @@ export const SiteNav = (): React.ReactElement => {
     <nav className="nav">
       <div className="nav-inner">
         <div className="nav-left">
-          <span>DEJAN&nbsp;PETKOVIĆ</span>
+          <span className="nav-name">Dejan Petković</span>
         </div>
         <div className="nav-right">
           <a href="#about">About</a>

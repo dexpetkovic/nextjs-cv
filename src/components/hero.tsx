@@ -5,17 +5,28 @@ export const Hero = (): React.ReactElement => {
     <section className="hero" id="top">
       <div className="hero-head">
         <div className="hero-intro">
+          <p className="hero-eyebrow">Lead AI Engineer and Architect</p>
           <h1 className="hero-name">
             Dejan
             <br />
-            <span className="it">Petković</span>
+            Petković
           </h1>
           <p className="hero-role">
-            Lead AI Engineer and Architect, currently at{' '}
+            Founding engineer of a clinical AI platform at{' '}
             <a href="https://delphyr.ai" target="_blank" rel="noopener noreferrer">
               Delphyr B.V.
-            </a>
+            </a>{' '}
+            I take agentic AI systems from zero to production, with the evals, guardrails and
+            integrations that keep them working.
           </p>
+          <div className="hero-actions">
+            <a className="btn on-light primary" href="#contact">
+              Get in touch
+            </a>
+            <a className="btn on-light" href="/CV_Dejan_Petkovic.pdf" target="_blank" rel="noopener noreferrer">
+              Download CV (PDF)
+            </a>
+          </div>
         </div>
 
         <img

@@ -113,6 +113,7 @@ a {
   padding: 0 var(--pad-x);
 }
 .page-main > section {
+  scroll-margin-top: 60px;
   padding: 80px 0;
   border-top: 1px solid var(--line-2);
 }
@@ -170,13 +171,6 @@ a {
   line-height: 1.45;
   color: var(--ink-2);
 }
-.hero-role a {
-  color: var(--accent);
-  border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
-}
-.hero-role a:hover {
-  border-color: var(--accent);
-}
 .hero-portrait {
   flex: 0 1 300px;
   width: 300px;
@@ -232,10 +226,12 @@ a {
   line-height: 1.55;
   color: var(--ink);
 }
+.hero-role a,
 .about p a {
   color: var(--accent);
   border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
 }
+.hero-role a:hover,
 .about p a:hover {
   border-color: var(--accent);
 }
@@ -628,6 +624,10 @@ form.contact textarea:focus {
   border-color: var(--ink);
   outline: none;
 }
+form.contact input::placeholder,
+form.contact textarea::placeholder {
+  color: var(--ink-3);
+}
 form.contact textarea {
   min-height: 120px;
   resize: vertical;
@@ -682,9 +682,18 @@ form.contact .form-status.error {
 }
 
 /* ─── Responsive ─── */
+/* Below the page max width the canal band spans the full viewport. */
+@media (max-width: 1120px) {
+  .canal-band {
+    border-radius: 0;
+  }
+}
 @media (max-width: 880px) {
   .rail {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .page-main > section {
+    scroll-margin-top: 88px;
   }
   .hero-meta {
     margin-top: 40px;

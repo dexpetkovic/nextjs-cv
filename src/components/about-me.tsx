@@ -14,7 +14,7 @@ export const AboutMe = (): React.ReactElement => {
             challenge.
           </p>
           <p>
-            As a Dutch citizen and fluent speaker of English, Dutch and Serbian, I have worked extensively with{' '}
+            I am a Dutch citizen and fluent speaker of English, Dutch and Serbian. I have worked extensively with{' '}
             <span className="flag">Dutch 🇳🇱</span>, <span className="flag">American 🇺🇸</span> and{' '}
             <span className="flag">British 🇬🇧</span> customers.
           </p>
@@ -35,9 +35,8 @@ export const AboutMe = (): React.ReactElement => {
             .
           </p>
           <p>
-            I love to spend my free time with family, to explore emerging technologies and take care of my health via balanced
-            diet and strength training. I became fluent in Dutch a long time ago, and I love to keep it brushed up by using it
-            daily at work.
+            I love to spend my free time with family and take care of my health via balanced diet and strength training. I
+            became fluent in Dutch a long time ago, and I love to keep it brushed up by using it daily at work.
           </p>
           <p>
             And as a Dutchman, I take my kids to school in our Urban Arrow <em>bakfiets</em> (cargobike). So fun and{' '}

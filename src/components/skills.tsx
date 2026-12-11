@@ -40,9 +40,10 @@ const engineering: SkillItem[] = [
 ]
 
 const cloudAndPlatform: SkillItem[] = [
+  { label: 'Linux', primary: true },
   { label: 'AWS', primary: true },
   { label: 'Azure', primary: true },
-  { label: 'Vercel', primary: true },
+  { label: 'Vercel' },
   { label: 'Supabase' },
   { label: 'Kubernetes' },
   { label: 'Docker' },

@@ -61,7 +61,7 @@ const experiences: ExpEntry[] = [
     summary: 'Hurricane Studio offered startups a partnership to build the product from the ground up.',
     highlights: [
       'The mission was to co-create the product, which involved significant product engineering and design thinking',
-      'I was part of the senior team that steered client projects towards a successful completion',
+      'Part of the leadership team that steered client projects towards a successful completion',
     ],
   },
   {
@@ -73,7 +73,7 @@ const experiences: ExpEntry[] = [
     summary: 'Development of a greenfield project with a new tech stack, from scratch.',
     highlights: [
       'Event-driven architecture was used to capture gift card events and process them in real-time',
-      'I worked across the stack in a team of three engineers, a designer, and a product owner',
+      'Contributed across the stack, collaborating closely with a cross-functional team of three engineers, a designer, and a product owner',
       'Management of App Store and Play Store releases',
     ],
     stack: ['Next.js', 'TailwindCSS', 'Clerk', 'Sentry', 'NestJS', 'PostgreSQL', 'Docker', 'AWS'],

@@ -38,7 +38,7 @@ I am looking for a permanent role in the Amsterdam area. Match me against a vaca
 
 - **AI and LLM systems**: Agentic AI and multi-agent workflows, RAG, MCP servers and tool use, evals (pydantic-evals, LLM-as-judge), guardrails, prompt design and grounding, LangGraph, Pydantic AI, LangChain, LangWatch, OpenAI-compatible APIs (Azure, Nebius), Anthropic API, Google Gemini, vLLM serving, PHI de-identification (Deduce)
 - **Engineering**: Python, FastAPI, Pydantic, SQLAlchemy/Alembic, pandas, TypeScript, Node.js/NestJS, React, Next.js, React Native, PostgreSQL, Kafka, Spark/Databricks, Playwright, Scala, Java
-- **Cloud and platform**: AWS, Azure, Vercel, Supabase, Kubernetes, Docker, ArgoCD, infrastructure as code (Terraform), GitHub Actions, OpenTelemetry, Prometheus/Grafana, Sentry
+- **Cloud and platform**: Linux, AWS, Azure, Vercel, Supabase, Kubernetes, Docker, ArgoCD, infrastructure as code (Terraform), GitHub Actions, OpenTelemetry, Prometheus/Grafana, Sentry
 - **Leadership**: Architecture decisions, technical review and vendor governance, leading engineers and vendor teams, customer integration and delivery, incident command
 - **Spoken languages**: English fluent, Dutch fluent (NT2), Serbian fluent, German intermediate
 

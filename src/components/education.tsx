@@ -22,12 +22,15 @@ const education: EduEntry[] = [
   },
 ]
 
-const certificates = [
-  { label: 'Acclaim badges', href: 'https://www.credly.com/users/dejan-petkovic/badges' },
+type Certificate = { label: string; href?: string }
+
+const certificates: Certificate[] = [
+  { label: 'Microsoft Certified: AZ-100, Azure Infrastructure and Deployment' },
   {
-    label: 'Coursera certificates',
+    label: 'Machine Learning (Coursera)',
     href: 'https://coursera.org/share/32a42acb44082359b7c10bfea2f765ee',
   },
+  { label: 'Credly badges', href: 'https://www.credly.com/users/dejan-petkovic/badges' },
 ]
 
 export const Education = (): React.ReactElement => {
@@ -52,17 +55,23 @@ export const Education = (): React.ReactElement => {
         <div className="skill-group edu-certs">
           <h4>Certificates</h4>
           <div className="skill-tags">
-            {certificates.map((c) => (
-              <a
-                key={c.href}
-                className="tag"
-                href={c.href}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {c.label}
-              </a>
-            ))}
+            {certificates.map((c) =>
+              c.href ? (
+                <a
+                  key={c.label}
+                  className="tag"
+                  href={c.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {c.label}
+                </a>
+              ) : (
+                <span key={c.label} className="tag">
+                  {c.label}
+                </span>
+              ),
+            )}
           </div>
         </div>
       </div>

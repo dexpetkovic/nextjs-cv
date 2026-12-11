@@ -16,6 +16,13 @@ const projects: StandardProject[] = [
     href: 'https://github.com/dexpetkovic/herdr-mcp',
   },
   {
+    title: 'brAIn',
+    domain: 'github.com/dexpetkovic/brAIn',
+    description:
+      'WhatsApp-based AI assistant built with NestJS and Google Gemini. Handles WhatsApp webhook events and generates contextual replies, with an MCP server that lets the model store, update and retrieve memories.',
+    href: 'https://github.com/dexpetkovic/brAIn',
+  },
+  {
     title: 'Biller',
     domain: 'biller.elands.studio',
     description:
@@ -34,13 +41,6 @@ const projects: StandardProject[] = [
     domain: '2e-woning.nl',
     description: 'Box 3 tax calculator for a second home and other investments. Built for the Dutch market.',
     href: 'https://2e-woning.nl',
-  },
-  {
-    title: 'brAIn',
-    domain: 'github.com/dexpetkovic/brAIn',
-    description:
-      'WhatsApp-based AI assistant built with NestJS and Google Gemini. Handles WhatsApp webhook events and generates contextual replies, with an MCP server that lets the model store, update and retrieve memories.',
-    href: 'https://github.com/dexpetkovic/brAIn',
   },
 ]
 

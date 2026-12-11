@@ -61,7 +61,7 @@ const experiences: ExpEntry[] = [
     summary: 'Hurricane Studio offered startups a partnership to build the product from the ground up.',
     highlights: [
       'The mission was to co-create the product, which involved significant product engineering and design thinking',
-      'I was part of the senior team that steered client projects towards a successful completion',
+      'Part of the leadership team that steered client projects towards a successful completion',
     ],
   },
   {
@@ -73,7 +73,7 @@ const experiences: ExpEntry[] = [
     summary: 'Development of a greenfield project with a new tech stack, from scratch.',
     highlights: [
       'Event-driven architecture was used to capture gift card events and process them in real-time',
-      'I worked across the stack in a team of three engineers, a designer, and a product owner',
+      'Contributed across the stack, collaborating closely with a cross-functional team of three engineers, a designer, and a product owner',
       'Management of App Store and Play Store releases',
     ],
     stack: ['Next.js', 'TailwindCSS', 'Clerk', 'Sentry', 'NestJS', 'PostgreSQL', 'Docker', 'AWS'],
@@ -145,12 +145,12 @@ const experiences: ExpEntry[] = [
     role: 'Senior System Engineer',
     company: 'Liberty Global B.V.',
     summary:
-      "As member of Liberty Global's OTT streaming solution architecture &amp; engineering team, I worked on the architecture of various system components, developing AWS (micro)services infrastructure, CDN content delivery, Adobe AEM and their integration.",
+      "Member of the streaming media team that integrated the components of Liberty Global's OTT streaming platform. I reviewed and signed off the deliverables of external vendor and partner teams, and guided them through the company's architecture standards.",
     highlights: [
-      'Microservices development in Python',
-      'Deep knowledge of web and backend application design, streaming technologies, HA scalable infrastructure, AWS cloud and full stack network protocols, acquired through work with high availability services',
-      'Data analysis with Jupyter, Wireshark, Conviva and Omniture',
-      'Performing code reviews and overall system troubleshooting',
+      'Enabled the EPAM delivery team on the web platform behind Ziggo GO (NL) and Virgin Media TV (UK). I ran the AWS and Adobe AEM environments, automated deployments and infrastructure as code, and handled certificates, network access and new brand launches',
+      "Found a gap at handover: the network architecture's CDN design covered video streaming but had no HTTP(S) content delivery. I stepped in, defined the technical requirements with the CDN vendor, validated each delivery and held the vendor to the agreed scope until the feature went live",
+      'Built microservices in Python, and analysed streaming quality and usage data with Pandas, Jupyter, Conviva and Omniture to find and prioritise platform issues',
+      'Troubleshot production across the web, backend, streaming and network layers, using Wireshark for network traces',
     ],
   },
 ]

@@ -32,14 +32,15 @@ I am looking for a permanent role in the Amsterdam area. Match me against a vaca
 - **Fertifa** (via Hurricane Studio), Fullstack Software Engineer and team lead, 12/2021 to 11/2023. Reproductive healthcare platform.
 - **KPN Technium B.V.**, Senior Software Engineer, 06/2018 to 12/2021. Azure ETL platform on Kafka, Spark and Flink.
 - **IPsoft B.V.**, Software Engineer and technical lead, 02/2017 to 05/2018. Amelia conversational AI framework.
-- **Liberty Global B.V.**, Senior System Engineer, 06/2012 to 01/2017. OTT streaming architecture on AWS.
+- **Liberty Global B.V.**, Senior System Engineer, 06/2012 to 01/2017. Signed off vendor and partner deliverables on the OTT streaming platform, enabled the EPAM delivery team for Ziggo GO and Virgin Media TV, and drove a CDN vendor to deliver HTTP(S) content delivery.
 
 ## Skills
 
-- **AI and LLM systems**: LLM APIs (OpenAI-compatible: Azure ML, Nebius; Google Gemini), MCP servers and agentic tool use, Pydantic AI and pydantic-evals, prompt design and grounding, LLM-as-judge evaluation, guardrails, LangWatch, PHI de-identification (Deduce)
-- **Languages**: Python, TypeScript, Scala, Java
-- **Frameworks and libraries**: FastAPI, Pydantic, SQLAlchemy/Alembic, PostgreSQL, Node.js/NestJS, Kafka, Spark/Databricks, Flink, pandas, React, React Native, Next.js, TailwindCSS, Playwright, Jest
-- **Platforms**: Kubernetes, Docker, ArgoCD, AWS, Azure, Terraform, GitHub Actions, OpenTelemetry, Prometheus/Grafana, Sentry
+- **AI and LLM systems**: Agentic AI and multi-agent workflows, RAG, MCP servers and tool use, evals (pydantic-evals, LLM-as-judge), guardrails, prompt design and grounding, LangGraph, Pydantic AI, LangChain, LangWatch, OpenAI-compatible APIs (Azure, Nebius), Anthropic API, Google Gemini, vLLM serving, PHI de-identification (Deduce)
+- **Engineering**: Python, FastAPI, Pydantic, SQLAlchemy/Alembic, pandas, TypeScript, Node.js/NestJS, React, Next.js, React Native, PostgreSQL, Kafka, Spark/Databricks, Playwright, Scala, Java
+- **Cloud and platform**: Linux, AWS, Azure, Vercel, Supabase, Kubernetes, Docker, ArgoCD, infrastructure as code (Terraform), GitHub Actions, OpenTelemetry, Prometheus/Grafana, Sentry
+- **Leadership**: Architecture decisions, technical review and vendor governance, leading engineers and vendor teams, customer integration and delivery, incident command
+- **Spoken languages**: English fluent, Dutch fluent (NT2), Serbian fluent, German intermediate
 
 ## Education
 
@@ -48,16 +49,17 @@ I am looking for a permanent role in the Amsterdam area. Match me against a vaca
 
 ## Certificates
 
-- Acclaim badges: https://www.credly.com/users/dejan-petkovic/badges
-- Coursera certificates: https://coursera.org/share/32a42acb44082359b7c10bfea2f765ee
+- Microsoft Certified: AZ-100, Azure Infrastructure and Deployment
+- Machine Learning (Coursera): https://coursera.org/share/32a42acb44082359b7c10bfea2f765ee
+- Credly badges: https://www.credly.com/users/dejan-petkovic/badges
 
 ## Side projects
 
 - **Herdr MCP** (https://github.com/dexpetkovic/herdr-mcp): MCP server that connects the Tesla Grok assistant to herdr agents, so I can follow and steer coding agents by voice while driving.
+- **brAIn** (https://github.com/dexpetkovic/brAIn): WhatsApp-based AI assistant built with NestJS and Google Gemini, with an MCP server for storing and retrieving memories.
 - **Biller** (https://biller.elands.studio/): Invoicing for freelancers, sold as a one-time purchase.
 - **Bouwen** (https://bouwen.elands.studio/): Renovation progress communication for the Dutch market.
 - **2e-woning.nl** (https://2e-woning.nl): Box 3 tax calculator for a second home and other investments.
-- **brAIn** (https://github.com/dexpetkovic/brAIn): WhatsApp-based AI assistant built with NestJS and Google Gemini, with an MCP server for storing and retrieving memories.
 
 ## Contact
 

@@ -2,7 +2,7 @@
   "compilerOptions": {
     "rootDir": "./"
   },
-  "exclude": [],
+  "exclude": ["apps"],
   "extends": "./tsconfig.json",
   "include": [
     "./*.*",

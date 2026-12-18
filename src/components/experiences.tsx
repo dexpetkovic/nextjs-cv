@@ -68,7 +68,7 @@ const experiences: ExpEntry[] = [
     from: '2024-09-01',
     to: '2025-07-01',
     role: 'Expert Software Engineer',
-    company: 'Totally Gifts',
+    company: 'UK gifting platform',
     via: 'Hurricane Studio',
     summary: 'Development of a greenfield project with a new tech stack, from scratch.',
     highlights: [

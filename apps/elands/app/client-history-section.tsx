@@ -9,7 +9,7 @@ export function ClientHistorySection() {
         <span>IPsoft</span>
         <span>Grndhouse</span>
         <span>Fertifa</span>
-        <span>Totally Gifts</span>
+        <span>UK gifting platform</span>
       </div>
     </section>
   )
